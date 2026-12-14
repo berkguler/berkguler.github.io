@@ -4,4 +4,4 @@ reviewer:
   - { name: IEEE Robotics and Automation Letters, short: RA-L }
   - { name: IEEE International Conference on Robotics and Automation, short: ICRA }
   - { name: IEEE/ASME Transactions on Mechatronics, short: T-MECH }
-  - { name: IEEE Transactions on Haptics, short: T-HAPTICS }
+  - { name: IEEE Transactions on Haptics, short: ToH }
